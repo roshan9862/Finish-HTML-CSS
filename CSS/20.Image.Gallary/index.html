@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <style>
+        body{
+            font-family: sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1{
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .Gallery{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+            gap: 15px;
+        }
+        .Gallery img{
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .Gallery img:hover{
+            transform: scale(1.05);
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Simple CSS Image Gallery</h1>
+
+    <div class="Gallery">
+        <img src="https://images.unsplash.com/photo-1562170824-b547dae88b97?ixlib=rb-1.2.1&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080&fit=max&ixid=eyJhcHBfaWQiOjEyMDd9"
+        alt="Nature-1"
+        />
+        <img src="https://tse3.mm.bing.net/th/id/OIP.8dS3acJsINpsw3RrEmG1qQHaLH?rs=1&pid=ImgDetMain&o=7&rm=3"
+        alt="Nature-2"
+        />
+        <img src="https://th.bing.com/th/id/R.df2fc32d38f5afa637505ed5f04e1843?rik=rF9sqmaU8khl2A&riu=http%3a%2f%2fimages.unsplash.com%2fphoto-1527555197883-98e27ca0c1ea%3fixlib%3drb-1.2.1%26q%3d80%26fm%3djpg%26crop%3dentropy%26cs%3dtinysrgb%26w%3d1080%26fit%3dmax%26ixid%3deyJhcHBfaWQiOjEyMDd9&ehk=%2fuhBb36KUeF9BWfqjjjKvVBss%2b6RJy2M5X%2bOy9uS1lo%3d&risl=&pid=ImgRaw&r=0"
+        alt="Nature-3"
+        />
+        <img src="https://i.pinimg.com/originals/65/4e/67/654e6721d115e118e5d6126926eb61b2.png"
+        alt="Nature-4"
+        />
+        <img src="https://images.unsplash.com/photo-1552931668-b6fedfb82b1a?ixlib=rb-1.2.1&w=1000&q=80"
+        alt="Nature-5"
+        />
+        <img src="https://www.fotoerik.com/wp-content/uploads/2019/11/Unsplash-Landscape-102.jpg"
+        alt="Nature-6"
+        />
+    </div>
+    
+</body>
+</html>

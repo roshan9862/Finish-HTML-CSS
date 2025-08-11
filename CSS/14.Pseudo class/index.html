@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo class</title>
+
+    <style>
+        a{
+            color: blue;
+        }
+
+        a:hover{
+            color: red;
+        }
+        a:visited{
+            color:purple;
+        }
+
+        button:active{
+            background-color: green;
+            color: white;
+        }
+        input:focus{
+            border: 2px solid blue;
+        }
+
+        ul li:first-child{
+            font-weight: bold;
+        }
+
+        ul li:nth-child(3){
+            color:orange
+        }
+    </style>
+</head>
+<body>
+    <h1>Pseudo-classes Demo</h1>
+
+    <a href="#">Hover over this link</a>
+    <br/>
+    <br/>
+    <button>Click ME!!!</button>
+    <br/>
+    <br/>
+    <input type="text"placeholder="Focus on me"/>
+    <br/>
+    <br/>
+
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Cherry</li>
+        <li>Date</li>
+    </ul>
+    
+</body>
+</html>

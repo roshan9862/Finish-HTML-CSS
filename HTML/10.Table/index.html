@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 70%;
+        }
+
+        th,
+        td{
+            border: 1px solid #555;
+            padding:8px 12Px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Marks Table</h1>
+    <table>
+        <thead>
+            <th>Roll No.</th>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+
+            <tbody>
+                <tr>
+                    <td>102</td>
+                    <td>Tomba Meitei</td>
+                    <td>css</td>
+                    <td>95</td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>Chaoba</td>
+                    <td>Javascript</td>
+                    <td>93</td>
+                </tr>
+
+                <tr>
+                    <td>104</td>
+                    <td>Thoibi</td>
+                    <td>English</td>
+                    <td>99</td>
+                </tr>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Total Students : 3</td>
+                    </tr>
+                </tfoot>
+            </tbody>
+        </thead>
+    </table>
+</body>
+</html>

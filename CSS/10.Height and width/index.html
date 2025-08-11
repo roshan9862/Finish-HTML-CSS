@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Height and Width</title>
+
+    <style>
+        .fixed-box{
+            width: 300px;
+            height: 150px;
+            background-color: #d1c4e9;
+            margin-bottom: 10px;
+        }
+
+        .percent-box{
+            width:80%;
+            height: 100px;
+            background-color: #ffccbc;
+            margin-bottom: 10px;
+        }
+        .viewport-box{
+            width: 100vw;
+            height: 20vh;
+            background-color: #b2dfdb;
+            margin-bottom: 10px;
+        }
+        .limited-box{
+            width: 500px;
+            max-width: 90%;
+            min-height: 100px;
+            background-color: #ffe082;
+            overflow: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Height and width Example</h1>
+
+    <div class="fixed-box">Fixed dimentions (px)</div>
+    <div class="percent-box">Relative dimentions(%)</div>
+    <div class="viewport-box">Viewport units(vw/vh)</div>
+    <div class="limited-box">
+        This box max-width and min-height.Try resizing the browser window to see the effect
+    </div>
+</body>
+</html>

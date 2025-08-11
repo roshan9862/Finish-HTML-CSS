@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css shadow</title>
+    <style>
+
+    .text-effect{
+        font-size: 36px;
+        text-shadow: 2px 2px 5px gray;
+    }
+
+    .box-shadow{
+        width: 300px;
+        padding: 20px;
+        margin: 20px;
+        background-color: white;
+        box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+    }
+    .inset-box{
+        background-color: #f1f1f1;
+        box-shadow: inset 3px 3px 6px #ccc;
+        padding: 20px;
+    }
+
+
+    </style>
+</head>
+<body>
+    <h1 class="text-effect">shadows Text</h1>
+
+    <div class="box-shadow">This box has a normal shadow</div>
+
+    <div class="inset-box">This one has an insert shadow(inside the box).</div>
+    
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLOAT</title>
+
+    <style>
+        .float-left{
+            float: left;
+            width: 40%;
+            background-color: #ffdfba;
+            padding: 10px;
+            margin: 20px;
+        }
+
+        .float-right{
+            float: right;
+            width: 40%;
+            background-color: #bae1ff;
+            padding: 10px;
+            margin-left: 20px;
+        }
+        .clear-both{
+            clear:both;
+        }
+    </style>
+</head>
+<body>
+    <h1>Float Example</h1>
+
+    <div class="float-left">This box floats to the left.</div>
+    <div class="float-right">This box float to the right.</div>
+
+    <p class="clear-both">
+        This paragraph appears below the floated element because of<code>clear:both</code>
+    </p>
+    
+</body>
+</html>
